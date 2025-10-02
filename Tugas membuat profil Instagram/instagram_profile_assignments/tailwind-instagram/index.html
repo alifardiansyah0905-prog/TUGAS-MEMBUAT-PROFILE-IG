@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Profil Instagram — Tailwind</title>
+  <!-- Tailwind CDN (no separate CSS file as required) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-zinc-900 antialiased">
+  <!-- Header Profile -->
+  <header class="max-w-5xl mx-auto px-4 py-6 grid grid-cols-1 sm:grid-cols-[auto,1fr] gap-6 border-b border-zinc-200">
+    <!-- Avatar -->
+    <div class="flex sm:justify-center">
+      <img src="assets/img/Poto propil.jpg" alt="Foto Profil" class="w-24 h-24 sm:w-36 sm:h-36 rounded-full object-cover ring-1 ring-zinc-200" />
+    </div>
+    <!-- Info -->
+    <div>
+      <div class="flex flex-wrap items-center gap-3">
+        <h1 class="text-2xl font-semibold">@alipooee</h1>
+        <button class="px-3 py-1.5 rounded-md border border-zinc-200 text-sm">Edit Profil</button>
+      </div>
+      <ul class="flex gap-6 mt-3 text-sm">
+        <li><b>12</b> postingan</li>
+        <li><b>9jt</b> pengikut</li>
+        <li><b>5</b> mengikuti</li>
+      </ul>
+      <div class="mt-3 text-sm leading-relaxed">
+        <p class="font-semibold">Lief</p>
+        <p>I'll make you safe no matter where you are.</p>
+
+      </div>
+      <!-- Highlights -->
+      <div class="flex gap-4 overflow-x-auto py-4">
+        <div class="flex flex-col items-center gap-1">
+  <div class="w-[76px] h-[76px] rounded-full ring-1 ring-zinc-200 grid place-items-center bg-white">
+    <img src="assets/img/highlight makkah.jpg" alt="H1" class="w-[68px] h-[68px] rounded-full object-cover" />
+  </div>
+  <span class="text-zinc-500 text-xs">MAKKAH</span>
+</div>
+        <div class="flex flex-col items-center gap-1">
+  <div class="w-[76px] h-[76px] rounded-full ring-1 ring-zinc-200 grid place-items-center bg-white">
+    <img src="assets/img/highlight jogja.jpg" alt="H2" class="w-[68px] h-[68px] rounded-full object-cover" />
+  </div>
+  <span class="text-zinc-500 text-xs">JOGJA</span>
+</div>
+        <div class="flex flex-col items-center gap-1">
+  <div class="w-[76px] h-[76px] rounded-full ring-1 ring-zinc-200 grid place-items-center bg-white">
+    <img src="assets/img/hightlig new york.jpg" alt="H3" class="w-[68px] h-[68px] rounded-full object-cover" />
+  </div>
+  <span class="text-zinc-500 text-xs">NEW YORK</span>
+</div>
+        <div class="flex flex-col items-center gap-1">
+  <div class="w-[76px] h-[76px] rounded-full ring-1 ring-zinc-200 grid place-items-center bg-white">
+    <img src="assets/img/hightlight sidney.jpg" alt="H4" class="w-[68px] h-[68px] rounded-full object-cover" />
+  </div>
+  <span class="text-zinc-500 text-xs">SIDNEY</span>
+</div>
+        <div class="flex flex-col items-center gap-1">
+  <div class="w-[76px] h-[76px] rounded-full ring-1 ring-zinc-200 grid place-items-center bg-white">
+    <img src="assets/img/hightlight singapore.jpg" alt="H5" class="w-[68px] h-[68px] rounded-full object-cover" />
+  </div>
+  <span class="text-zinc-500 text-xs">SINGAPORE</span>
+</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Tabs -->
+  <nav class="max-w-5xl mx-auto px-4 flex justify-center gap-8 uppercase tracking-wider text-xs font-semibold border-b border-zinc-200">
+    <button class="tab py-3 border-t-2 border-transparent data-[active=true]:border-current flex items-center gap-2" data-name="posts" data-active="true"> 
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></svg>
+      Postingan
+    </button>
+    <button class="tab py-3 border-t-2 border-transparent flex items-center gap-2" data-name="reels">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm6 4 6 4-6 4V8Z"/></svg>
+      Reels
+    </button>
+    <button class="tab py-3 border-t-2 border-transparent flex items-center gap-2" data-name="tagged">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M20.59 13.41 12 22l-8.59-8.59A2 2 0 0 1 3 12V4a2 2 0 0 1 2-2h8a2 2 0 0 1 1.41.59l6.18 6.18a2 2 0 0 1 0 2.82ZM7 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg>
+      Ditandai
+    </button>
+  </nav>
+
+  <!-- Panels -->
+  <main class="max-w-5xl mx-auto px-1">
+    <!-- Posts: default mobile 1 col, sm:2, md:3 (ketentuan mobile-first) -->
+    <section data-panel="posts" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-1 py-1">
+      <a href="#" class="relative group aspect-square bg-zinc-200 overflow-hidden">
+  <img src="assets/img/2.jpg" alt="Post p1" class="w-full h-full object-cover group-hover:opacity-90 transition" loading="lazy" />
+  <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 text-white font-semibold flex items-center justify-center gap-6 transition">
+  </div>
+</a>
+      <a href="#" class="relative group aspect-square bg-zinc-200 overflow-hidden">
+  <img src="assets/img/7.jpg" alt="Post p2" class="w-full h-full object-cover group-hover:opacity-90 transition" loading="lazy" />
+  <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 text-white font-semibold flex items-center justify-center gap-6 transition">
+  </div>
+</a>
+      <a href="#" class="relative group aspect-square bg-zinc-200 overflow-hidden">
+  <img src="assets/img/3.jpg" alt="Post p3" class="w-full h-full object-cover group-hover:opacity-90 transition" loading="lazy" />
+  <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 text-white font-semibold flex items-center justify-center gap-6 transition">
+  </div>
+</a>
+      <a href="#" class="relative group aspect-square bg-zinc-200 overflow-hidden">
+  <img src="assets/img/6.jpg" alt="Post p4" class="w-full h-full object-cover group-hover:opacity-90 transition" loading="lazy" />
+  <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 text-white font-semibold flex items-center justify-center gap-6 transition">
+  </div>
+</a>
+      <a href="#" class="relative group aspect-square bg-zinc-200 overflow-hidden">
+  <img src="assets/img/5.jpg" alt="Post p5" class="w-full h-full object-cover group-hover:opacity-90 transition" loading="lazy" />
+  <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 text-white font-semibold flex items-center justify-center gap-6 transition">
+  </div>
+</a>
+      <a href="#" class="relative group aspect-square bg-zinc-200 overflow-hidden">
+  <img src="assets/img/4.jpg" alt="Post p6" class="w-full h-full object-cover group-hover:opacity-90 transition" loading="lazy" />
+  <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 text-white font-semibold flex items-center justify-center gap-6 transition">
+  </div>
+</a>
+      <a href="#" class="relative group aspect-square bg-zinc-200 overflow-hidden">
+  <img src="assets/img/1.jpg" alt="Post p7" class="w-full h-full object-cover group-hover:opacity-90 transition" loading="lazy" />
+  <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 text-white font-semibold flex items-center justify-center gap-6 transition">
+  </div>
+</a>
+      <a href="#" class="relative group aspect-square bg-zinc-200 overflow-hidden">
+  <img src="assets/img/KCG1.jpg" alt="Post p8" class="w-full h-full object-cover group-hover:opacity-90 transition" loading="lazy" />
+  <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 text-white font-semibold flex items-center justify-center gap-6 transition">
+  </div>
+</a>
+      <a href="#" class="relative group aspect-square bg-zinc-200 overflow-hidden">
+  <img src="assets/img/KCG5.jpg" alt="Post p9" class="w-full h-full object-cover group-hover:opacity-90 transition" loading="lazy" />
+  <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 text-white font-semibold flex items-center justify-center gap-6 transition">
+  </div>
+</a>
+      <a href="#" class="relative group aspect-square bg-zinc-200 overflow-hidden">
+  <img src="assets/img/KCG3.jpg" alt="Post p10" class="w-full h-full object-cover group-hover:opacity-90 transition" loading="lazy" />
+  <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 text-white font-semibold flex items-center justify-center gap-6 transition">
+  </div>
+</a>
+      <a href="#" class="relative group aspect-square bg-zinc-200 overflow-hidden">
+  <img src="assets/img/KCG2.jpg" alt="Post p11" class="w-full h-full object-cover group-hover:opacity-90 transition" loading="lazy" />
+  <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 text-white font-semibold flex items-center justify-center gap-6 transition">
+  </div>
+</a>
+      <a href="#" class="relative group aspect-square bg-zinc-200 overflow-hidden">
+  <img src="assets/img/billie.jpg" alt="Post p12" class="w-full h-full object-cover group-hover:opacity-90 transition" loading="lazy" />
+  <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 text-white font-semibold flex items-center justify-center gap-6 transition">
+  </div>
+</a>
+    </section>
+
+  <!-- Footer -->
+  <footer class="max-w-5xl mx-auto px-4 py-10 text-center text-xs text-zinc-500">
+    &copy; Profil Instagram (Tailwind)
+  </footer>
+
+</body>
+</html>

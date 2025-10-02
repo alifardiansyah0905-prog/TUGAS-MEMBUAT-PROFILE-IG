@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Profil Instagram — Bootstrap 5 Grid</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/custom.css" rel="stylesheet">
+</head>
+<body class="bg-white text-dark">
+  <div class="container py-4 border-bottom">
+    <div class="row g-4 align-items-center">
+      <div class="col-auto">
+        <img src="assets/img/KCG1.jpg" class="rounded-circle border" style="width: 136px; height: 136px; object-fit: cover;" alt="Foto Profil">
+      </div>
+      <div class="col">
+        <div class="d-flex flex-wrap align-items-center gap-2">
+          <h1 class="h3 mb-0">@alipsudahbaik</h1>
+          <button class="btn btn-outline-secondary btn-sm">Edit Profile</button>
+        </div>
+        <ul class="list-inline my-2 small m-0">
+          <li class="list-inline-item"><b>12</b> posts</li>
+          <li class="list-inline-item"><b>9rb</b> followers</li>
+          <li class="list-inline-item"><b>5</b> following</li>
+        </ul>
+        <div class="small">
+          <p class="fw-semibold mb-0">ardlief</p>
+          <p class="mb-1">oh menghilang, bunga kesayangan ku diambil orang.</p>
+        </div>
+        <!-- Highlights -->
+        <div class="d-flex gap-3 overflow-auto py-3">
+          <div class="text-center">
+  <div class="rounded-circle border d-grid place-items-center highlight-ring">
+    <img src="assets/img/adele.jpg" class="rounded-circle" style="width:68px;height:68px;object-fit:cover" alt="H1">
+  </div>
+  <div class="text-muted small">P</div>
+</div>
+          <div class="text-center">
+  <div class="rounded-circle border d-grid place-items-center highlight-ring">
+    <img src="assets/img/billie.jpg" class="rounded-circle" style="width:68px;height:68px;object-fit:cover" alt="H2">
+  </div>
+  <div class="text-muted small">I</div>
+</div>
+          <div class="text-center">
+  <div class="rounded-circle border d-grid place-items-center highlight-ring">
+    <img src="assets/img/kenny.jpg" class="rounded-circle" style="width:68px;height:68px;object-fit:cover" alt="H3">
+  </div>
+  <div class="text-muted small">L</div>
+</div>
+          <div class="text-center">
+  <div class="rounded-circle border d-grid place-items-center highlight-ring">
+    <img src="assets/img/celine.jpg" class="rounded-circle" style="width:68px;height:68px;object-fit:cover" alt="H4">
+  </div>
+  <div class="text-muted small">O</div>
+</div>
+          <div class="text-center">
+  <div class="rounded-circle border d-grid place-items-center highlight-ring">
+    <img src="assets/img/siti nurhaliza.jpg" class="rounded-circle" style="width:68px;height:68px;object-fit:cover" alt="H5">
+  </div>
+  <div class="text-muted small">O</div>
+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tabs -->
+  <div class="border-bottom">
+    <div class="container d-flex justify-content-center gap-4 text-uppercase small fw-semibold">
+      <button class="btn btn-link py-3 text-decoration-none tab active" data-name="posts">Posts</button>
+      <button class="btn btn-link py-3 text-decoration-none tab" data-name="reels">Reels</button>
+      <button class="btn btn-link py-3 text-decoration-none tab" data-name="tagged">Tagged</button>
+    </div>
+  </div>
+
+  <main class="container my-2">
+    <!-- Responsive grid using Bootstrap breakpoints -->
+    <section data-panel="posts" class="row g-1">
+      <div class="col-12 col-sm-6 col-lg-4">
+  <a href="#" class="card ratio ratio-1x1 overflow-hidden border-0 shadow-none">
+    <img src="assets/img/Poto propil.jpg" class="w-100 h-100 object-fit-cover" alt="Post p1" loading="lazy">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-25 opacity-0 hover-opacity text-white fw-semibold d-flex align-items-center justify-content-center gap-3">❤ 111  💬 7</div>
+  </a>
+</div>
+      <div class="col-12 col-sm-6 col-lg-4">
+  <a href="#" class="card ratio ratio-1x1 overflow-hidden border-0 shadow-none">
+    <img src="assets/img/2.jpg" class="w-100 h-100 object-fit-cover" alt="Post p2" loading="lazy">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-25 opacity-0 hover-opacity text-white fw-semibold d-flex align-items-center justify-content-center gap-3">❤ 222  💬 14</div>
+  </a>
+</div>
+      <div class="col-12 col-sm-6 col-lg-4">
+  <a href="#" class="card ratio ratio-1x1 overflow-hidden border-0 shadow-none">
+    <img src="assets/img/3.jpg" class="w-100 h-100 object-fit-cover" alt="Post p3" loading="lazy">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-25 opacity-0 hover-opacity text-white fw-semibold d-flex align-items-center justify-content-center gap-3">❤ 333  💬 21</div>
+  </a>
+</div>
+      <div class="col-12 col-sm-6 col-lg-4">
+  <a href="#" class="card ratio ratio-1x1 overflow-hidden border-0 shadow-none">
+    <img src="assets/img/4.jpg" class="w-100 h-100 object-fit-cover" alt="Post p4" loading="lazy">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-25 opacity-0 hover-opacity text-white fw-semibold d-flex align-items-center justify-content-center gap-3">❤ 444  💬 28</div>
+  </a>
+</div>
+      <div class="col-12 col-sm-6 col-lg-4">
+  <a href="#" class="card ratio ratio-1x1 overflow-hidden border-0 shadow-none">
+    <img src="assets/img/5.jpg" class="w-100 h-100 object-fit-cover" alt="Post p5" loading="lazy">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-25 opacity-0 hover-opacity text-white fw-semibold d-flex align-items-center justify-content-center gap-3">❤ 555  💬 35</div>
+  </a>
+</div>
+      <div class="col-12 col-sm-6 col-lg-4">
+  <a href="#" class="card ratio ratio-1x1 overflow-hidden border-0 shadow-none">
+    <img src="assets/img/6.jpg" class="w-100 h-100 object-fit-cover" alt="Post p6" loading="lazy">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-25 opacity-0 hover-opacity text-white fw-semibold d-flex align-items-center justify-content-center gap-3">❤ 666  💬 42</div>
+  </a>
+</div>
+      <div class="col-12 col-sm-6 col-lg-4">
+  <a href="#" class="card ratio ratio-1x1 overflow-hidden border-0 shadow-none">
+    <img src="assets/img/KCG2.jpg" class="w-100 h-100 object-fit-cover" alt="Post p7" loading="lazy">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-25 opacity-0 hover-opacity text-white fw-semibold d-flex align-items-center justify-content-center gap-3">❤ 777  💬 49</div>
+  </a>
+</div>
+      <div class="col-12 col-sm-6 col-lg-4">
+  <a href="#" class="card ratio ratio-1x1 overflow-hidden border-0 shadow-none">
+    <img src="assets/img/KCG3.jpg" class="w-100 h-100 object-fit-cover" alt="Post p8" loading="lazy">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-25 opacity-0 hover-opacity text-white fw-semibold d-flex align-items-center justify-content-center gap-3">❤ 888  💬 56</div>
+  </a>
+</div>
+      <div class="col-12 col-sm-6 col-lg-4">
+  <a href="#" class="card ratio ratio-1x1 overflow-hidden border-0 shadow-none">
+    <img src="assets/img/KCG4.jpg" class="w-100 h-100 object-fit-cover" alt="Post p9" loading="lazy">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-25 opacity-0 hover-opacity text-white fw-semibold d-flex align-items-center justify-content-center gap-3">❤ 999  💬 63</div>
+  </a>
+</div>
+      <div class="col-12 col-sm-6 col-lg-4">
+  <a href="#" class="card ratio ratio-1x1 overflow-hidden border-0 shadow-none">
+    <img src="assets/img/KCG5.jpg" class="w-100 h-100 object-fit-cover" alt="Post p10" loading="lazy">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-25 opacity-0 hover-opacity text-white fw-semibold d-flex align-items-center justify-content-center gap-3">❤ 1110  💬 70</div>
+  </a>
+</div>
+      <div class="col-12 col-sm-6 col-lg-4">
+  <a href="#" class="card ratio ratio-1x1 overflow-hidden border-0 shadow-none">
+    <img src="assets/img/1.jpg" class="w-100 h-100 object-fit-cover" alt="Post p11" loading="lazy">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-25 opacity-0 hover-opacity text-white fw-semibold d-flex align-items-center justify-content-center gap-3">❤ 1221  💬 77</div>
+  </a>
+</div>
+      <div class="col-12 col-sm-6 col-lg-4">
+  <a href="#" class="card ratio ratio-1x1 overflow-hidden border-0 shadow-none">
+    <img src="assets/img/highlight jogja.jpg" class="w-100 h-100 object-fit-cover" alt="Post p12" loading="lazy">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-25 opacity-0 hover-opacity text-white fw-semibold d-flex align-items-center justify-content-center gap-3">❤ 1332  💬 84</div>
+  </a>
+</div>
+    </section>
+  </main>
+
+  <footer class="container text-center text-muted small py-5">&copy; Profil Instagram alip</footer>
+</body>
+</html>
